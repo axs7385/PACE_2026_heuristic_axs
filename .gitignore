@@ -1,0 +1,10 @@
+build/
+pace2026_heuristic
+*.o
+*.a
+*.so
+*.dylib
+*.exe
+*.out
+*.log
+__pycache__/
